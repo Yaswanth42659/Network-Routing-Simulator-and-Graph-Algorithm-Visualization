@@ -35,7 +35,7 @@ void simulatepacketwithdelay(packet &p, graph &g) {
         p.current_node = v;
         p.total_time += delay;
 
-        this_thread::sleep_for(chrono::milliseconds(500));
+        // this_thread::sleep_for(chrono::milliseconds(500));
     }
 
     p.delivered = true;
