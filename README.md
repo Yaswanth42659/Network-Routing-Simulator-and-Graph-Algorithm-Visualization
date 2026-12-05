@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #  DSA Graph Visualizer & Network Simulation
 
 ## Overview
@@ -106,3 +107,7 @@ This project is a **Data Structures & Algorithms based Graph Simulator and Visua
 - Python (Flask) → Backend API
 - HTML/CSS/JS → Frontend visualization
 
+=======
+# Network-Routing-Simulator-and-Graph-Algorithm-Visualization
+A C++ based Network Routing Simulator using Graph Algorithms, Dijkstra's Shortest Path, Kruskal's Minimum Spanning Tree and Packet Simulation.
+>>>>>>> 9442ddb7e41327173495ac17b564363164fbb3fa
